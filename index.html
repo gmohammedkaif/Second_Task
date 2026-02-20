@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app">
+        <div class="left">
+            <form>
+                <input type="text" placeholder="Search City">
+                <button>Search</button>
+            </form>
+            <div class="weather-info">
+                <div class="weather-image"><img src="photos/weather-img.png" alt=""></div>
+                <div class="temperature"><h1>30 <sup>.c</sup></h1></div>
+                <div class="city-detail">
+                    <div class="city-name">Chennai, </div>
+                    <div class="temp-day">Monday</div>
+                </div>
+            </div>
+            <div class="temp-detail">
+                <div class="detail1">
+                    <img src="photos/LR-img.svg" alt="">
+                    <h2>Light Rain</h2>
+                </div>
+                <div class="detail2">
+                    <img src="photos/mini-temp.svg" alt="">
+                    <h2>Min Temperature-28c</h2>
+                </div>
+                <div class="detail3">
+                    <img src="photos/max-temp.svg" alt="">
+                    <h2>Max Temperature-31c</h2>
+                </div>
+            </div>
+            <div class="air-detail">
+                <div class="humidity">
+                    <img src="photos/humidity.svg"  alt="">
+                    <h4>83% <br><span>Humidity</span></h4>
+                </div>
+                <div class="wind-speed">
+                    <img src="photos/wind.svg"  alt="">
+                    <h4>6km/h <br><span>Wind Speed</span></h4>
+                </div>
+            </div>
+        </div>
+        <div class="right">
+            <div class="today">
+                <div>Today</div>
+                <div>Week</div>
+            </div>
+            <div class="weekly-weather">
+                <div class="friday">
+                    <h4>Fri</h4>
+                    <img src="photos/sun-img.png" alt="">
+                    <p>24.5C</p>
+                </div>
+                <div class="saturday">
+                    <h4>Sat</h4>
+                    <img src="photos/light-rain-img.png" alt="">
+                    <p>25.9C</p>
+                </div>
+                <div class="sunday">
+                    <h4>Sun</h4>
+                    <img src="photos/cloudy-img.png" alt="">
+                    <p>27C</p>
+                </div>
+            </div>
+            <div class="today-overview">Today's Overview</div>
+            <div class="weather-etc">
+                <div class="air-quality">
+                    <div class="textLabel"></div>
+                    <h3></h3>
+                    <div class="imageLabel"></div>
+                </div>
+                <div class="uv-index">
+                    <div class="textLabel"></div>
+                    <h3></h3>
+                    <div class="imageLabel"></div>
+                </div>
+                <div class="pressure">
+                    <div class="textLabel"></div>
+                    <h3></h3>
+                    <div class="imageLabel"></div>
+                </div>
+            </div>
+            <div class="last-section">
+                <div class="precepetation"></div>
+                <div class="sun-detail">
+                    <h3>Sunrise & Sunset</h3>
+                    <div class="sunrise">
+                        <img src="" alt="">
+                        <h4></h4>
+                    </div>
+                    <div class="sunset">
+                        <img src="" alt="">
+                        <h4></h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
