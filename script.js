@@ -1,9 +1,7 @@
 
 const apiKey = "5d38330c756a4054b9094415262002"  //my api key
 
-
 let searchButton = document.querySelector("#btn")
-
 let temp = document.querySelector("#temperature")
 let city_name = document.querySelector(".city-name")
 let weatherImage = document.querySelector(".weather-icon")
@@ -46,9 +44,7 @@ async function weatherSearch(city) {
         loader.classList.add("hidden")
     }
 
-
 }
-
 
 function updateWeather(data) {
     temp.innerHTML = data.current.temp_c + `°C`
@@ -72,7 +68,6 @@ function updateWeather(data) {
     inputval.value = ""
 
 }
-
 
 searchButton.addEventListener("click", function () {
     let inputValue = document.querySelector("#inputField").value.trim()
