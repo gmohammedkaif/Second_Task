@@ -11,81 +11,124 @@
 <body>
     <div class="app">
         <div class="left">
-            <form>
-                <input type="text" placeholder="Search City">
-                <button>Search</button>
-            </form>
+            <div class="search-area">
+                <input spellcheck="false" autocomplete="off" id="inputField" type="text" placeholder="Search City....">
+                <button id="btn">Search</button>
+            </div>
+           
             <div class="weather-info">
-                <div class="weather-image"><img src="photos/weather-img.png" alt=""></div>
-                <div class="temperature"><h1>30 <sup>.c</sup></h1></div>
+                 
+                <div class="weather-image">
+                 <img class="weather-icon" src="photos/weather-img.png" alt=""></div>
+                    <div id="loader" class="loader hidden"></div>
+                <div class="temperature">
+                    <h1 id="temperature">27.7°C</h1>
+                </div>
                 <div class="city-detail">
                     <div class="city-name">Chennai, </div>
-                    <div class="temp-day">Monday</div>
+                    <div class="temp-day"><h3 id="temp-day">friday</h3></div>
                 </div>
             </div>
             <div class="temp-detail">
                 <div class="detail1">
                     <img src="photos/LR-img.svg" alt="">
-                    <h2>Light Rain</h2>
+                    <p id="cloud">Light Rain</p>
                 </div>
                 <div class="detail2">
                     <img src="photos/mini-temp.svg" alt="">
-                    <h2>Min Temperature-28c</h2>
+                    <p id="min"> Min Temperature : 19.2°C</p>
                 </div>
                 <div class="detail3">
                     <img src="photos/max-temp.svg" alt="">
-                    <h2>Max Temperature-31c</h2>
+                    <p id="max"> Max Temperature : 33.2°C</p>
                 </div>
             </div>
             <div class="air-detail">
                 <div class="humidity">
-                    <img src="photos/humidity.svg"  alt="">
-                    <h4>83% <br><span>Humidity</span></h4>
+                    <img src="photos/humidity.svg" alt="">
+                    <div class="humidit">
+                        <h4 id="humidity">83% </h4>
+                        <h4>Humidity</h4>
+                    </div>
                 </div>
                 <div class="wind-speed">
-                    <img src="photos/wind.svg"  alt="">
-                    <h4>6km/h <br><span>Wind Speed</span></h4>
+                    <img src="photos/wind.svg" alt="">
+                    <div class="windy">
+                        <h4 id="wind">6km/h</h4>
+                        <h4> Wind Speed</h4>
+                    </div>
                 </div>
             </div>
         </div>
         <div class="right">
             <div class="today">
                 <div>Today</div>
-                <div>Week</div>
+                <div class="week">Week</div>
             </div>
-            <div class="weekly-weather">
-                <div class="friday">
+            <div id="weekly-weather" class="weekly-weather">
+                <!-- <div class="box1 friday">
                     <h4>Fri</h4>
                     <img src="photos/sun-img.png" alt="">
                     <p>24.5C</p>
                 </div>
-                <div class="saturday">
+                <div class="box1 saturday">
                     <h4>Sat</h4>
                     <img src="photos/light-rain-img.png" alt="">
                     <p>25.9C</p>
                 </div>
-                <div class="sunday">
+                <div class="box1 sunday">
                     <h4>Sun</h4>
                     <img src="photos/cloudy-img.png" alt="">
                     <p>27C</p>
                 </div>
+                <div class="box1 monday">
+                    <h4>Mon</h4>
+                    <img src="photos/cloudy-img.png" alt="">
+                    <p>27C</p>
+                </div>
+                <div class="box1 tuesday">
+                    <h4>Tue</h4>
+                    <img src="photos/cloudy-img.png" alt="">
+                    <p>27C</p>
+                </div>
+                <div class="box1 wednesday">
+                    <h4>Wed</h4>
+                    <img src="photos/cloudy-img.png" alt="">
+                    <p>27C</p>
+                </div>
+                <div class="box1 thursday">
+                    <h4>Thu</h4>
+                    <img src="photos/cloudy-img.png" alt="">
+                    <p>27C</p>
+                </div> -->
+
             </div>
-            <div class="today-overview">Today's Overview</div>
+            <h4>Today's Overview</h4>
             <div class="weather-etc">
-                <div class="air-quality">
-                    <div class="textLabel"></div>
-                    <h3></h3>
-                    <div class="imageLabel"></div>
+                <div class="card air-quality">
+                    <div class="textLabel">Air Quality Index</div>
+                    <h3 id="air">17</h3>
+                    <div class="imageLabel">
+                        <div class="label1">Good</div>
+                        <img src="photos/air-quality.png" alt="">
+                    </div>
                 </div>
-                <div class="uv-index">
-                    <div class="textLabel"></div>
-                    <h3></h3>
-                    <div class="imageLabel"></div>
+                <div class="card uv-index">
+                    <div class="textLabel">UV Index</div>
+                    <h3 id="uv">2.5</h3>
+                    <div class="imageLabel">
+                        <div class="label2">Moderate</div>
+                        <img src="photos/uv.png" alt="">
+                    </div>
                 </div>
-                <div class="pressure">
-                    <div class="textLabel"></div>
-                    <h3></h3>
-                    <div class="imageLabel"></div>
+                <div class="card pressure">
+                    <div class="textLabel">Pressure (hPA)</div>
+                    <h3 id="pressure">29.88</h3>
+                    <div class="imageLabel">
+                        <div class="label3">Normal</div>
+                        <img src="photos/pressure.png" alt="">
+
+                    </div>
                 </div>
             </div>
             <div class="last-section">
@@ -93,12 +136,18 @@
                 <div class="sun-detail">
                     <h3>Sunrise & Sunset</h3>
                     <div class="sunrise">
-                        <img src="" alt="">
-                        <h4></h4>
+                        <img src="photos/sunset.svg" alt="">
+                        <div class="scontent">
+                            <h6>Sunrise</h6>
+                            <h4 id="sunrise">06:34 AM</h4>
+                        </div>
                     </div>
                     <div class="sunset">
-                        <img src="" alt="">
-                        <h4></h4>
+                        <img src="photos/sunset.svg" alt="">
+                        <div class="scontent">
+                            <h6>Sunset</h6>
+                            <h4 id="sunset">06:23 PM</h4>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -108,3 +157,31 @@
 </body>
 
 </html>
+
+
+<!-- <div class="footer">
+          <div class="graph-section">
+            <h3>7-Day Temperature Forecast</h3>
+            <canvas id="forecastChart" width="400" height="200"></canvas>
+          </div>
+
+          <div class="sun-box box">
+            <h4 class="sunn">Sunrise & Sunset</h4>
+            <div class="ss">
+              <img src="assests/Icon.png" alt="" />
+              <div class="scontent">
+                <h6>Sunrise</h6>
+                <h4 id="sunrise">7.06AM</h4>
+              </div>
+            </div>
+            <div class="ss">
+              <img src="assests/Sunset.png" alt="" />
+              <div class="scontent">
+                <h6>Sunset</h6>
+                <h4 id="sunset">7.03PM</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div> -->
