@@ -286,6 +286,7 @@ button:hover {
 
 .city-detail {
     display: flex;
+    flex-direction: column;
     gap: 5px;
     justify-content: space-between;
     font-size: 25px;
